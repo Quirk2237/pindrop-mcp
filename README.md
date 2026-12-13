@@ -1,5 +1,7 @@
 # PinDrop MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quirk2237-pindrop-mcp-27d766b7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quirk2237-pindrop-mcp-27d766b7)
+
 Visual website feedback that closes the loop inside **Claude Code**, **Cursor**, **OpenAI Codex**, **Gemini CLI**, and any MCP client.
 
 Clients and teammates click anywhere on a live web page or staging preview to drop numbered feedback pins — with zero signup and zero browser extensions. Your coding agent connects to PinDrop's hosted Streamable HTTP MCP server (`https://mcp.pindrop.page`), reads the pin's route, DOM selector, viewport, screenshot, and comment thread, fixes the code, and resolves the pin once production is live.
